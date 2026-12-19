@@ -51,14 +51,6 @@
 [![DORD](https://img.shields.io/badge/DORD-dord.racing-E10600?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dord.racing/)
 [![DRNDT Studio](https://img.shields.io/badge/DRNDT_Studio-durandet.studio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://durandet.studio/)
 
-<br>
-
-**[8bits Editor](https://yanndurandet.github.io/8bitseditor/)**
-[![stars](https://img.shields.io/github/stars/YannDurandet/8bitseditor?style=for-the-badge&color=E10600&labelColor=0D1117)](https://github.com/YannDurandet/8bitseditor)
-
-**[24h Gradients Clock](https://yanndurandet.github.io/24-hours-of-gradients/)**
-[![stars](https://img.shields.io/github/stars/YannDurandet/24-hours-of-gradients?style=for-the-badge&color=E10600&labelColor=0D1117)](https://github.com/YannDurandet/24-hours-of-gradients)
-
 </div>
 
 <br>
